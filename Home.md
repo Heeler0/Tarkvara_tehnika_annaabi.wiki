@@ -21,7 +21,8 @@ Teha site kus saab ülesse laadida õppematerjali. Voting, kommenteerimine, regi
 #### 
 
 
-### **2. Põhifunktsionaalsuse tegemine**
+### **2. Põhifunktsionaalsuse tegemine (Frontend ja Backend)**
 
 ### **3. Lisafunktsionaalsus**
-
+* Advanced search engine (kategooria järgi võimalik otsida faile)
+* 
