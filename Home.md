@@ -10,5 +10,5 @@ Teha site kus saab ülesse laadida õppematerjali. Voting, kommenteerimine, regi
 
 ### **2. Põhifunktsionaalsuse tegemine**
 
-### **3. Lisa funktsionaalsus**
+### **3. Lisafunktsionaalsus**
 
