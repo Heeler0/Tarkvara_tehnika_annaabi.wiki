@@ -1,6 +1,6 @@
 Grupi nimi: StarProgrammers
 
-Projekti plaan
+# **Projekti plaan**
 
 Teha site kus saab ülesse laadida õppematerjali. Voting, kommenteerimine, registreerimine, kategooriad
 
