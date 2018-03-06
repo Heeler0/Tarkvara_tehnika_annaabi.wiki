@@ -2,15 +2,15 @@ Grupi nimi: StarProgrammers
 
 # **Projekti plaan**
 
-Teha site kus saab ülesse laadida õppematerjali. Voting, kommenteerimine, registreerimine, kategooriad
+Teha lehekülg, kuhu saab ülesse laadida õppematerjali. Materjalide poolt hääletamine, kommenteerimine, registreerimine. Materjalide kategoriseerimine ja otsing.
 
 # **Iteratsioonid**
 
 ### **1. Kujundus, mock-up, algeline funktsionaalsus**
 
-* Saab üleslaadida faile (max 5mb)
+* Saab üles laadida faile (max 5mb)
 * Algse andmebaasi tegemine
-* Saidi tegemine ja kujundus
+* Saidi tegemine ja kujundus nii, et saaks üles laaditud faile vaadata ja alla laadida.
 
 ### **2. Põhifunktsionaalsuse tegemine (Frontend ja Backend)**
 
