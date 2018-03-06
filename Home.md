@@ -15,8 +15,8 @@ Teha lehekülg, kuhu saab ülesse laadida õppematerjali. Materjalide poolt hä�
 ### **2. Põhifunktsionaalsuse tegemine (Frontend ja Backend)**
 
 * Registreerimine kasutajaks
-* Võimalik näha faile ja otsida neid (basic search engine)
-* Saab allalaadida teiste kasutajate faile ja hinnata neid (thumps up või down) ning kommenteerida
+* Võimalik faile otsida (basic search engine)
+* Saab hinnata teiste kasutajate faile (thumps up või down) ning kommenteerida
 * Kategooriate tegemine
 
 ### **3. Lisafunktsionaalsus**
