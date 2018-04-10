@@ -1,1 +1,1 @@
-[Imgur](https://i.imgur.com/2FJeTc1.png)
+[Burn down chart](https://i.imgur.com/zTTTgcR.png)
