@@ -1,0 +1,2 @@
+# Lühikirjeldus
+Tegu on leheküljega, kuhu saab ülesse laadida õppematerjale. Materjalide poolt saab hääletada, kommenteerida ja kõik on võimalik, siis kui ennast registreerida kasustajaks. Materjalid on kategoriseeritud ja neid on võimalik ka otsida.
