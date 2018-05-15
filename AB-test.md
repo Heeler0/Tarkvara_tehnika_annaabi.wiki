@@ -1,2 +1,4 @@
 # Katsejäneste tagasiside
-Algselt sai html injectonit teha, aga hiljem sai probleem lahendatud. Uus disain meeldis kasutajatele rohkem kui eelmine eriti meeldis responsive design' osa. Kommentaarija värv võiks olla teist värvi mis kommentaar. 
+* Html injection võimalik ( sai tänu sellele tagasisidele parandasime probleemi ära)
+* Uus disain meeldis rohkem kui eelmine ning eriti meeldis responsive design' osa. 
+* Kommenteerija värv võiks olla teist värvi mis kommentaar. 
